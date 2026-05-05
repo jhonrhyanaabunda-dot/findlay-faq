@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)https://findlay-faq.netlify.app/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Subaru Questions Answered — Findlay Subaru of Las Vegas FAQ</title>
+<meta name="description" content="Your Subaru questions answered — Findlay Subaru of Las Vegas FAQ. Pricing, trade-ins, service, financing, models, and the Subaru Love Promise. 6455 Roy Horn Way.">
+<meta name="theme-color" content="#1A4784">
+<style>
+  :root{
+    /* Subaru blues — same palette as the existing Findlay site */
+    --blue:#1971d4; --blue-deep:#004a8c; --blue-ink:#0b3a6f; --blue-soft:#e8f1fb;
+    --gold:#e0a32c;
+    --ink:#1d252c; --ink-soft:#3a444c; --muted:#5c6163;
+    --rule:#d9dee2; --rule-soft:#eef1f3;
+    --paper:#ffffff; --paper-2:#f7f8f9; --white:#ffffff;
+    /* Helvetica Neue — matches Findlay/Subaru house typeface */
+    --display:"Helvetica Neue","HelveticaNeueLTW05-55Roman",Helvetica,Arial,sans-serif;
+    --sans:"Helvetica Neue","HelveticaNeueLTW05-55Roman",Helvetica,Arial,sans-serif;
+    --radius-md:14px; --radius-pill:999px;
+    --maxw:1240px; --col:720px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-size:17px;line-height:1.65}
+  img{display:block;max-width:100%}
+  a{color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+  a:hover{color:var(--blue)}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+
+  /* Hero */
+  .hero{padding:80px 0 60px;border-bottom:1px solid var(--rule)}
+  .hero .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:28px}
+  .hero .eyebrow .pip{width:10px;height:10px;background:var(--blue);border-radius:50%;box-shadow:0 0 0 4px rgba(25,113,212,.15)}
+  .hero h1{font-family:var(--display);font-weight:800;font-size:clamp(36px,4.6vw,60px);line-height:1.1;letter-spacing:.005em;text-transform:uppercase;margin:0 0 24px;color:var(--ink);text-wrap:balance}
+  .hero h1 em{font-style:normal;font-weight:800;color:var(--blue-deep)}
+  .hero h1 .num{font-feature-settings:"lnum";font-weight:800}
+  .hero .deck{font-size:22px;line-height:1.45;max-width:760px;color:var(--ink-soft);font-weight:300;margin:0 0 44px;text-wrap:pretty}
+  .hero-meta{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:28px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:22px 0;margin-bottom:24px}
+  .hero-meta .item .lbl{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .hero-meta .item .val{font-family:var(--display);font-size:18px;color:var(--ink);font-weight:500}
+  .hero-meta .item .val small{display:block;font-family:var(--sans);font-size:12px;color:var(--muted);font-weight:400;letter-spacing:0;margin-top:2px}
+  .byline{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:36px}
+  .byline strong{color:var(--ink);font-weight:600}
+
+  /* Article grid */
+  .article-grid{display:grid;grid-template-columns:220px minmax(0,1fr) 220px;gap:64px;padding:80px 0 0}
+  .article-grid > .body{max-width:720px;margin:0 auto;min-width:0}
+
+  /* TOC */
+  .toc{position:sticky;top:32px;align-self:start;font-size:13px}
+  .toc h4{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;font-weight:600}
+  .toc ol{list-style:none;padding:0;margin:0;counter-reset:toc}
+  .toc li{counter-increment:toc;border-top:1px solid var(--rule);padding:10px 0}
+  .toc li:last-child{border-bottom:1px solid var(--rule)}
+  .toc a{color:var(--ink-soft);text-decoration:none;display:flex;gap:12px;align-items:baseline;transition:color .2s ease}
+  .toc a::before{content:counter(toc,decimal-leading-zero);color:var(--muted);font-variant-numeric:tabular-nums;font-size:11px;letter-spacing:.08em;flex:none;width:22px}
+  .toc a:hover{color:var(--blue)}
+
+  /* Right gutter */
+  .gutter{align-self:start;position:sticky;top:32px;display:flex;flex-direction:column;gap:16px}
+  .gutter .chip{border:1px solid var(--rule);background:var(--white);border-radius:var(--radius-md);padding:18px;font-size:13px;line-height:1.5}
+  .gutter .chip .lbl{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .gutter .chip .stars{color:var(--gold);letter-spacing:2px;font-size:14px;margin-bottom:4px}
+  .gutter .chip strong{font-family:var(--display);font-size:28px;font-weight:500;color:var(--ink);display:block;line-height:1}
+  .gutter .chip .sub{font-size:12px;color:var(--muted);margin-top:4px}
+  .gutter .chip .title{font-family:var(--display);font-size:15px;font-weight:600;color:var(--ink);line-height:1.3;margin-bottom:6px}
+
+  /* Section */
+  section.s{scroll-margin-top:32px;padding:60px 0;border-top:1px solid var(--rule)}
+  section.s:first-of-type{border-top:none;padding-top:0}
+  .section-num{display:flex;align-items:baseline;gap:16px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:18px}
+  .section-num::after{content:"";flex:1;height:1px;background:var(--rule)}
+  h2.section-h{font-family:var(--display);font-weight:800;font-size:clamp(28px,3.4vw,44px);line-height:1.12;letter-spacing:.005em;text-transform:uppercase;margin:0 0 28px;color:var(--ink);text-wrap:balance}
+  h2.section-h em{font-style:normal;color:var(--blue-deep);font-weight:800}
+  p{margin:0 0 18px}
+  p.lede{font-size:19px;line-height:1.55;color:var(--ink-soft)}
+
+  /* FAQ accordion (Nissan-style native <details>) */
+  .faq{margin:18px 0 0}
+  .faq details{border-top:1px solid var(--ink);padding:22px 0}
+  .faq details:last-of-type{border-bottom:1px solid var(--ink)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:18px;font-family:var(--display);font-size:20px;font-weight:500;color:var(--ink);line-height:1.25;letter-spacing:-.01em}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{content:"+";font-family:var(--sans);font-size:24px;font-weight:300;color:var(--blue);width:24px;flex:none;transition:transform .2s ease;line-height:1}
+  .faq details[open] summary::before{content:"–"}
+  .faq .answer{padding:14px 0 4px 42px;font-size:16px;line-height:1.65;color:var(--ink-soft);max-width:660px}
+  .faq .answer p{margin:0 0 12px}
+  .faq .answer p:last-child{margin:0}
+  .faq .answer ul{padding-left:18px;margin:0 0 12px}
+  .faq .answer ul li{margin:4px 0}
+
+  /* Inline CTA */
+  .cta-inline{background:var(--blue-deep);color:var(--white);border-radius:var(--radius-md);padding:28px 32px;margin:50px 0;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+  .cta-inline .copy{flex:1 1 280px;min-width:0}
+  .cta-inline .copy h5{font-family:var(--display);font-size:18px;font-weight:800;margin:0 0 4px;color:var(--white);line-height:1.2;letter-spacing:.02em;text-transform:uppercase}
+  .cta-inline .copy p{margin:0;color:rgba(255,255,255,.78);font-size:13px;line-height:1.5}
+  .cta-inline .actions{display:flex;gap:10px;flex:none}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:var(--radius-pill);font-size:13px;font-weight:600;letter-spacing:.04em;text-decoration:none;border:1px solid transparent;transition:background .2s,color .2s,border-color .2s;white-space:nowrap}
+  .btn.primary{background:var(--white);color:var(--blue-deep)}
+  .btn.primary:hover{background:var(--paper-2)}
+  .btn.ghost{color:var(--white);border-color:rgba(255,255,255,.5)}
+  .btn.ghost:hover{background:rgba(255,255,255,.1);border-color:var(--white)}
+  .btn .arrow{transition:transform .2s}
+  .btn:hover .arrow{transform:translateX(3px)}
+
+  /* Closing CTA */
+  .closing-cta{padding:80px 0 72px;border-top:1px solid var(--rule);background:var(--paper-2);text-align:center}
+  .closing-cta h3{font-family:var(--display);font-weight:800;font-size:clamp(26px,3vw,38px);text-transform:uppercase;margin:0 0 16px;color:var(--ink)}
+  .closing-cta p{max-width:640px;margin:0 auto 32px;font-size:17px;color:var(--ink-soft)}
+  .closing-cta .phones{display:flex;flex-wrap:wrap;justify-content:center;gap:32px 48px;margin-top:36px;padding-top:32px;border-top:1px solid var(--rule)}
+  .closing-cta .phones .col{font-size:13px;color:var(--muted)}
+  .closing-cta .phones .col .lbl{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .closing-cta .phones .col .num{font-family:var(--display);font-size:20px;font-weight:600;color:var(--ink);display:block;margin-bottom:4px}
+  .closing-cta .phones .col a{color:var(--ink);text-decoration:none}
+  .closing-cta .phones .col a:hover{color:var(--blue-deep)}
+  .closing-cta .actions{display:inline-flex;gap:10px}
+  .closing-cta .btn.primary{background:var(--blue-deep);color:var(--white)}
+  .closing-cta .btn.primary:hover{background:var(--blue-ink)}
+  .closing-cta .btn.ghost{color:var(--blue-deep);border-color:var(--rule)}
+  .closing-cta .btn.ghost:hover{background:var(--white)}
+
+  /* Footer */
+  footer.disclosures{padding:32px 0 40px;font-size:12px;color:var(--muted);text-align:center;border-top:1px solid var(--rule)}
+  footer.disclosures a{color:var(--muted)}
+
+  @media (max-width:1100px){
+    .article-grid{grid-template-columns:1fr;gap:32px;padding:48px 0 0}
+    .toc{position:static}
+    .toc ol{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px}
+    .toc li{border-top:none;padding:6px 0}
+    .toc li:last-child{border-bottom:none}
+    .gutter{position:static;flex-direction:row;flex-wrap:wrap}
+    .gutter .chip{flex:1 1 220px}
+  }
+  @media (max-width:760px){
+    .wrap{padding:0 20px}
+    .hero{padding:48px 0 32px}
+    .hero-meta{grid-template-columns:1fr 1fr;gap:18px;padding:18px 0}
+    .cta-inline{flex-direction:column;align-items:stretch;padding:22px 24px}
+    .cta-inline .actions{width:100%}
+    .cta-inline .actions .btn{flex:1;text-align:center;justify-content:center}
+    .closing-cta .actions{display:flex;flex-direction:column;width:100%;max-width:320px;margin:0 auto}
+    .closing-cta .actions .btn{width:100%;justify-content:center}
+    .faq summary{font-size:17px}
+    .faq .answer{padding-left:32px;font-size:15.5px}
+  }
+  @media (max-width:480px){
+    .toc ol{grid-template-columns:1fr}
+    .faq summary{font-size:16px;gap:14px}
+    .faq summary::before{font-size:22px;width:20px}
+    .faq .answer{padding-left:24px;font-size:15px}
+  }
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><span class="pip"></span> Authorized Subaru retailer · Las Vegas, NV</div>
+    <h1>Your Subaru questions, <em>answered</em>. Everything you need to <span class="num">know</span>.</h1>
+    <p class="deck">Welcome to the Subaru questions FAQ. Whether you're a first-time Subaru buyer, a current owner curious about service options, or someone exploring financing options, we've compiled answers to frequently asked questions across nine key topics.</p>
+
+    <div class="hero-meta">
+      <div class="item"><div class="lbl">Reviews</div><div class="val">4.7 ★ Google<small>3,393 verified</small></div></div>
+      <div class="item"><div class="lbl">Award</div><div class="val">Love Promise<small>Retailer of the Year 2023</small></div></div>
+      <div class="item"><div class="lbl">Community</div><div class="val">$1.1M+<small>raised via Share the Love</small></div></div>
+      <div class="item"><div class="lbl">Address</div><div class="val">6455 Roy Horn Way<small>Las Vegas, NV 89118</small></div></div>
+    </div>
+
+    <div class="byline">By the Findlay Subaru editorial team · Reviewed by <strong>Burton Hughes, General Manager</strong> · <strong>Updated May 2026</strong></div>
+  </div>
+</header>
+
+<!-- ARTICLE -->
+<main class="wrap">
+  <div class="article-grid">
+
+    <!-- TOC -->
+    <nav class="toc" aria-label="Table of contents">
+      <h4>In this guide</h4>
+      <ol>
+        <li><a href="file:///Users/rhea/Downloads/Findlay_Faq.html#pricing">Pricing &amp; Inventory</a></li>
+        <li><a href="file:///Users/rhea/Downloads/Findlay_Faq.html#financing">Financing &amp; Trade-ins</a></li>
+        <li><a href="file:///Users/rhea/Downloads/Findlay_Faq.html#service">Service &amp; Maintenance</a></li>
+        <li><a href="file:///Users/rhea/Downloads/Findlay_Faq.html#models">Popular Models</a></li>
+        <li><a href="file:///Users/rhea/Downloads/Findlay_Faq.html#buying">Buying a Subaru</a></li>
+        <li><a href="file:///Users/rhea/Downloads/Findlay_Faq.html#warranty">Warranty &amp; Support</a></li>
+        <li><a href="file:///Users/rhea/Downloads/Findlay_Faq.html#subaru-brand">Subaru as a Brand</a></li>
+        <li><a href="file:///Users/rhea/Downloads/Findlay_Faq.html#dealership">About Our Dealership</a></li>
+        <li><a href="file:///Users/rhea/Downloads/Findlay_Faq.html#resources">Resources &amp; Links</a></li>
+      </ol>
+    </nav>
+
+    <!-- Body -->
+    <div class="body">
+
+      <!-- Intro -->
+      <section class="s" id="intro">
+        <div class="section-num"><span>The brief</span></div>
+        <h2 class="section-h">Findlay Subaru of Las Vegas — your <em>questions</em>, answered.</h2>
+        <p class="lede">Welcome to the Subaru questions FAQ. Whether you're a first-time Subaru buyer, a current owner curious about service options, or someone exploring financing options, we've compiled answers to frequently asked questions across nine key topics.</p>
+        <p>Browse our comprehensive guide or jump to a section using the table of contents. Call sales at <a href="tel:+17024952197">(702) 495-2197</a> if you would rather just talk to a human.</p>
+      </section>
+
+      <!-- §01 Pricing -->
+      <section class="s" id="pricing">
+        <div class="section-num"><span>Pricing &amp; Inventory</span></div>
+        <h2 class="section-h">Live inventory and <em>special orders</em>.</h2>
+        <div class="faq">
+          <details open="">
+            <summary>What is the current inventory?</summary>
+            <div class="answer">
+              <p>Our current inventory includes over 200 new Subaru vehicles and 300+ pre-owned vehicles. Browse our <a href="https://www.subaruoflasvegas.com/new-vehicles/">new inventory</a> and <a href="https://www.subaruoflasvegas.com/used-vehicles/">pre-owned inventory</a> online. Specific models in stock vary; call sales at (702) 495-2197 for real-time availability on a specific model or trim.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Can I order a vehicle if it's not in stock?</summary>
+            <div class="answer">
+              <p>Yes. We can special order any Subaru model with your choice of color, trim, and options. Lead times typically range from 8–12 weeks depending on market demand and production schedules. Contact our sales team at (702) 495-2197 for detailed ordering information.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Inline CTA -->
+      <aside class="cta-inline">
+        <div class="copy">
+          <h5>Schedule a test drive</h5>
+          <p>10+ models on the lot ready for demos — new and pre-owned.</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="https://www.subaruoflasvegas.com/schedule-test-drive/">Schedule <span class="arrow">→</span></a>
+          <a class="btn ghost" href="tel:+17024952197">(702) 495-2197</a>
+        </div>
+      </aside>
+
+      <!-- §02 Financing -->
+      <section class="s" id="financing">
+        <div class="section-num"><span>Financing &amp; Trade-ins</span></div>
+        <h2 class="section-h">Pre-approval, rates, and <em>trade values</em>.</h2>
+        <div class="faq">
+          <details open="">
+            <summary>Do you offer financing? What are typical interest rates?</summary>
+            <div class="answer">
+              <p>Yes, we offer financing through multiple lenders including Subaru Finance, Wells Fargo, Bank of America, and others. Interest rates depend on credit score, loan term, down payment, and current market conditions—typically ranging from 4.9% to 8.9% for well-qualified buyers. Pre-approval is available online at <a href="https://findlayfaq.netlify.app/financing">/financing</a> or by calling (702) 495-2197.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What are your trade-in values?</summary>
+            <div class="answer">
+              <p>Trade-in values are determined by vehicle condition, mileage, history, and current market demand. Get an instant estimate at <a href="https://www.subaruoflasvegas.com/finance/value-your-trade/">/trade-appraisal</a> or schedule an in-person appraisal by calling (702) 495-2197. We accept vehicles of any make and model.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- §03 Service -->
+      <section class="s" id="service">
+        <div class="section-num"><span>Service &amp; Maintenance</span></div>
+        <h2 class="section-h">Factory-scheduled maintenance, <em>same-day</em> service.</h2>
+        <div class="faq">
+          <details open="">
+            <summary>How do I schedule service?</summary>
+            <div class="answer">
+              <p>Schedule online at <a href="https://www.subaruoflasvegas.com/service/schedule-service/">/schedule-service</a> or call our service department at (702) 495-2149. Mon–Fri: 7am–6pm, Sat: 7am–5pm. We offer brake checks, oil changes, tire rotations, batteries, belts, fluids, diagnostics, and factory-scheduled maintenance.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What is covered under the Subaru warranty?</summary>
+            <div class="answer">
+              <p>New Subaru vehicles include a 3-year/36,000-mile basic warranty, 5-year/60,000-mile powertrain warranty, and 5-year/unlimited-mile corrosion warranty (rust perforation). Extended warranties are available. See your vehicle purchase documents or contact service at (702) 495-2149 for details.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- §04 Models -->
+      <section class="s" id="models">
+        <div class="section-num"><span>Popular Models</span></div>
+        <h2 class="section-h">Outback, Crosstrek, Forester, <em>Ascent</em>, and more.</h2>
+        <div class="faq">
+          <details open="">
+            <summary>What Subaru models are available?</summary>
+            <div class="answer">
+              <p>We carry the full Subaru lineup: Outback, Crosstrek, Ascent, Forester, Impreza, and Legacy. Each model is available with standard, premium, and sportier trims. Browse specs and reviews for each model at <a href="https://www.subaruoflasvegas.com/new-vehicles/">/new-inventory</a> or call (702) 495-2197.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Which model is most fuel-efficient?</summary>
+            <div class="answer">
+              <p>The Subaru Impreza achieves up to 38 highway MPG. The Crosstrek and Forester average 32–34 MPG combined. All-wheel-drive models use slightly more fuel than front-wheel-drive equivalents. EPA estimates vary by trim, drivetrain, and transmission type.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- §05 Buying -->
+      <section class="s" id="buying">
+        <div class="section-num"><span>Buying a Subaru</span></div>
+        <h2 class="section-h">Incentives, test drives, <em>no pressure</em>.</h2>
+        <div class="faq">
+          <details open="">
+            <summary>What are common incentives and rebates?</summary>
+            <div class="answer">
+              <p>Current incentives include cash rebates (up to $2,500 on select models), loyalty rebates for trade-ins, military/first responder discounts, and seasonal promotions. Offers change monthly. Contact sales at (702) 495-2197 or visit <a href="https://findlayfaq.netlify.app/incentives">/incentives</a> for current offers.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Can I get a test drive?</summary>
+            <div class="answer">
+              <p>Yes. Book a test drive online at <a href="https://www.subaruoflasvegas.com/schedule-test-drive/">/schedule-test-drive</a> or call (702) 495-2197. We typically have 10+ models on our lot ready for demos, including new and pre-owned vehicles.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- §06 Warranty -->
+      <section class="s" id="warranty">
+        <div class="section-num"><span>Warranty &amp; Support</span></div>
+        <h2 class="section-h">Coverage, recalls, and <em>peace of mind</em>.</h2>
+        <div class="faq">
+          <details open="">
+            <summary>Is the extended warranty worth it?</summary>
+            <div class="answer">
+              <p>That depends on your driving habits and long-term ownership plans. If you plan to keep your Subaru beyond 100,000 miles, an extended warranty can provide peace of mind. Subaru vehicles are known for reliability; the decision is personal. Discuss options with our finance team at (702) 495-2197.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What do I do if my vehicle recalls?</summary>
+            <div class="answer">
+              <p>Check <a href="https://www.nhtsa.gov/recalls">NHTSA's recall lookup</a> for your vehicle. We will contact you if a recall is issued for your vehicle. Service is free under recall campaigns. Call (702) 495-2149 to schedule.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- §07 Subaru Brand -->
+      <section class="s" id="subaru-brand">
+        <div class="section-num"><span>Subaru as a Brand</span></div>
+        <h2 class="section-h">The <em>Love Promise</em>, safety, and standard AWD.</h2>
+        <div class="faq">
+          <details open="">
+            <summary>What is the Subaru Love Promise?</summary>
+            <div class="answer">
+              <p>The Subaru Love Promise reflects the brand's commitment to community involvement. Each year, Subaru donates $250 million to nonprofits chosen by retailers and customers—an initiative called "Share the Love." Findlay Subaru of Las Vegas was named Subaru Love Promise Retailer of the Year in 2023 for our dedication to this cause.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How safe are Subaru vehicles?</summary>
+            <div class="answer">
+              <p>Subaru models consistently rank among the safest vehicles. Check <a href="https://www.iihs.org/ratings/top-safety-picks/2025/all/subaru">IIHS Subaru Top Safety Picks</a> for crash-test results. All models feature standard all-wheel-drive (unique in the compact car segment), which improves traction and stability in adverse conditions.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- §08 Dealership -->
+      <section class="s" id="dealership">
+        <div class="section-num"><span>About Our Dealership</span></div>
+        <h2 class="section-h">Hours, location, and the <em>team</em>.</h2>
+        <div class="faq">
+          <details open="">
+            <summary>Where are you located? What are your hours?</summary>
+            <div class="answer">
+              <p><strong>Location:</strong> 6455 Roy Horn Way, Las Vegas, NV 89118</p>
+              <p><strong>Sales:</strong> Mon–Sat 8am–8pm | Closed Sunday | (702) 495-2197</p>
+              <p><strong>Service:</strong> Mon–Fri 7am–6pm | Sat 7am–5pm | Closed Sunday | (702) 495-2149</p>
+              <p><strong>Parts:</strong> Mon–Fri 7am–6pm | Sat 7am–5pm | Closed Sunday | (702) 495-2140</p>
+            </div>
+          </details>
+          <details>
+            <summary>Who runs the dealership?</summary>
+            <div class="answer">
+              <p>Findlay Subaru of Las Vegas is part of the Findlay Automotive Group and managed by General Manager Burton Hughes. We employ over 120 team members dedicated to customer service.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- §09 Resources -->
+      <section class="s" id="resources">
+        <div class="section-num"><span>Resources &amp; Links</span></div>
+        <h2 class="section-h">Where to find <em>more</em> information.</h2>
+        <div class="faq">
+          <details open="">
+            <summary>Where can I find more information?</summary>
+            <div class="answer">
+              <ul>
+                <li><a href="https://www.subaru.com/" target="_blank" rel="noopener">Subaru.com</a> — official Subaru website</li>
+                <li><a href="https://www.subaruoflasvegas.com/" target="_blank" rel="noopener">Findlay Subaru of Las Vegas official site</a></li>
+                <li><a href="https://www.fueleconomy.gov/" target="_blank" rel="noopener">FuelEconomy.gov</a> — EPA fuel economy ratings</li>
+                <li><a href="https://www.iihs.org/ratings/top-safety-picks/2025/all/subaru" target="_blank" rel="noopener">IIHS Subaru Top Safety Picks</a> — independent crash-test results across the Subaru lineup</li>
+                <li><a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA recall lookup</a> — federal safety recall database</li>
+                <li><a href="https://caredge.com/dealer/subaru-of-las-vegas-findlay--nv-las-vegas" target="_blank" rel="noopener">CarEdge dealership transparency grade</a> — Findlay Subaru: Grade A, 100/100</li>
+                <li><a href="https://www.cars.com/dealers/195266/subaru-of-las-vegas/" target="_blank" rel="noopener">Cars.com Subaru of Las Vegas reviews</a> — verified customer reviews</li>
+                <li><a href="https://www.dealerrater.com/dealer/Subaru-of-Las-Vegas-dealer-reviews-39258/" target="_blank" rel="noopener">DealerRater Subaru of Las Vegas reviews</a> — verified customer reviews</li>
+                <li><a href="https://www.reviewjournal.com/autos/dealer-news/subaru-of-las-vegas-moving-into-new-complex-in-southwest-valley/" target="_blank" rel="noopener">Las Vegas Review-Journal: Subaru of Las Vegas relocation announcement (October 2017)</a></li>
+                <li><a href="https://www.wardsauto.com/subaru/findlay-subaru-of-las-vegas-excels-at-labors-of-love" target="_blank" rel="noopener">Wards Auto: "Findlay Subaru of Las Vegas Excels at Labors of Love" (May 2024)</a> — feature on the Love Promise award and dealership culture</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+    </div><!-- /.body -->
+
+    <!-- Right gutter -->
+    <aside class="gutter" aria-label="Sidebar">
+      <div class="chip">
+        <div class="lbl">Customer reviews</div>
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <strong>4.7 / 5.0</strong>
+        <div class="sub">across 3,393 Google reviews</div>
+      </div>
+      <div class="chip">
+        <div class="lbl">Award · 2023</div>
+        <div class="title">Subaru Love Promise Retailer of the Year</div>
+        <div class="sub">Subaru of America's highest retailer honor</div>
+      </div>
+      <div class="chip">
+        <div class="lbl">Community impact</div>
+        <strong>$1.1M+</strong>
+        <div class="sub">contributed to local charities through Subaru Share the Love (per Subaru of Las Vegas, Nov 2025)</div>
+      </div>
+    </aside>
+
+  </div><!-- /.article-grid -->
+</main>
+
+<!-- Closing CTA -->
+<section class="closing-cta">
+  <div class="wrap">
+    <h3>Ready to get started?</h3>
+    <p>Schedule a test drive, book service, browse current inventory, or request a trade appraisal — we'll meet you where you are.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://www.subaruoflasvegas.com/schedule-test-drive/">Schedule a test drive <span class="arrow">→</span></a>
+      <a class="btn ghost" href="https://www.subaruoflasvegas.com/new-vehicles/">Browse inventory</a>
+    </div>
+
+    <div class="phones">
+      <div class="col">
+        <div class="lbl">Sales</div>
+        <span class="num"><a href="tel:+17024952197">(702) 495-2197</a></span>
+        Mon–Sat: 8am–8pm · Closed Sunday
+      </div>
+      <div class="col">
+        <div class="lbl">Service</div>
+        <span class="num"><a href="tel:+17024952149">(702) 495-2149</a></span>
+        Mon–Fri: 7am–6pm · Sat: 7am–5pm
+      </div>
+      <div class="col">
+        <div class="lbl">Parts</div>
+        <span class="num"><a href="tel:+17024952140">(702) 495-2140</a></span>
+        Mon–Fri: 7am–6pm · Sat: 7am–5pm
+      </div>
+      <div class="col">
+        <div class="lbl">Location</div>
+        <span class="num">6455 Roy Horn Way</span>
+        Las Vegas, NV 89118 · <a href="https://maps.google.com/?q=Findlay+Subaru+Las+Vegas+6455+Roy+Horn+Way" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="disclosures">
+  <div class="wrap">
+    <p>© 2026 Findlay Subaru of Las Vegas. All rights reserved. · <a href="https://www.subaruoflasvegas.com/privacy">Privacy Policy</a> · <a href="https://www.subaruoflasvegas.com/terms">Terms of Service</a> · <a href="https://www.subaruoflasvegas.com/sitemap">Sitemap</a></p>
+    <p>Last reviewed and fact-verified May 1, 2026 by Burton Hughes, General Manager. Adapted by A3 Brands LLC.</p>
+  </div>
+</footer>
+
+
+
+</body></html>
